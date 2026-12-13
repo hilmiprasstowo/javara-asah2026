@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+@theme { --color-leaf:#2f5d3a; --color-clay:#b95a34; --color-cream:#f9f6ee; --font-sans:Inter, system-ui, sans-serif; }
+html { scroll-behavior:smooth; }
+body { @apply bg-cream text-stone-800 antialiased; }
+@layer base { button { cursor:pointer; } :focus-visible { outline:2px solid var(--color-clay); outline-offset:2px; } }
+.card { @apply rounded-2xl border border-stone-200/80 bg-white p-6 shadow-sm; }
+.btn { @apply cursor-pointer rounded-lg bg-clay px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:brightness-110 active:scale-95 disabled:cursor-not-allowed disabled:opacity-50; }
+.input { @apply w-full rounded-xl border border-stone-200 bg-white px-4 py-3 text-sm transition focus:border-leaf focus:ring-2 focus:ring-leaf/20 focus:outline-none; }
+.eyebrow { @apply text-xs font-bold tracking-widest text-clay uppercase; }
+h1 { @apply mb-6 text-3xl text-leaf; }
+.fade { animation:fade .3s ease-out; }
+@keyframes fade { from { opacity:0; transform:translateY(8px); } }
+@media (prefers-reduced-motion:reduce) { * { animation:none !important; transition:none !important; scroll-behavior:auto !important; } }

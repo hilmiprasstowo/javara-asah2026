@@ -1,0 +1,298 @@
+id,type,value,session_id,dummy,created_at
+1,search,gula kelapa,dummy-0,true,2026-12-10 20:00:00
+2,view,P001,dummy-0,true,2026-12-10 20:00:00
+3,direction,Javara Culture Kemang,dummy-0,true,2026-12-10 20:00:00
+4,chat,di mana lokasi toko kemang?,dummy-0,true,2026-12-10 20:00:00
+5,purchase,dummy,dummy-0,true,2026-12-10 20:00:00
+6,search,gula kelapa,dummy-1,true,2026-12-10 20:00:00
+7,view,P002,dummy-1,true,2026-12-10 20:00:00
+8,search,gula kelapa,dummy-2,true,2026-12-10 20:00:00
+9,view,P003,dummy-2,true,2026-12-10 20:00:00
+10,chat,berapa harga gula kelapa?,dummy-2,true,2026-12-10 20:00:00
+11,search,minyak kelapa,dummy-3,true,2026-12-10 20:00:00
+12,view,P004,dummy-3,true,2026-12-10 20:00:00
+13,direction,Javara Culture Kemang,dummy-3,true,2026-12-10 20:00:00
+14,search,minyak kelapa,dummy-4,true,2026-12-10 20:00:00
+15,view,P005,dummy-4,true,2026-12-10 20:00:00
+16,chat,bagaimana cara memesan?,dummy-4,true,2026-12-10 20:00:00
+17,search,beras organik,dummy-5,true,2026-12-10 20:00:00
+18,view,P006,dummy-5,true,2026-12-10 20:00:00
+19,search,mi sayur,dummy-6,true,2026-12-10 20:00:00
+20,view,P007,dummy-6,true,2026-12-10 20:00:00
+21,direction,Javara Culture Kemang,dummy-6,true,2026-12-10 20:00:00
+22,chat,di mana lokasi toko kemang?,dummy-6,true,2026-12-10 20:00:00
+23,search,gula kelapa,dummy-7,true,2026-12-10 20:00:00
+24,view,P008,dummy-7,true,2026-12-10 20:00:00
+25,search,gula kelapa,dummy-8,true,2026-12-10 20:00:00
+26,view,P009,dummy-8,true,2026-12-10 20:00:00
+27,chat,apakah produknya organik?,dummy-8,true,2026-12-10 20:00:00
+28,purchase,dummy,dummy-8,true,2026-12-10 20:00:00
+29,search,gula kelapa,dummy-9,true,2026-12-10 20:00:00
+30,view,P001,dummy-9,true,2026-12-10 20:00:00
+31,direction,Javara Culture Kemang,dummy-9,true,2026-12-10 20:00:00
+32,search,minyak kelapa,dummy-10,true,2026-12-10 20:00:00
+33,view,P002,dummy-10,true,2026-12-10 20:00:00
+34,chat,di mana lokasi toko kemang?,dummy-10,true,2026-12-10 20:00:00
+35,search,minyak kelapa,dummy-11,true,2026-12-10 20:00:00
+36,view,P003,dummy-11,true,2026-12-10 20:00:00
+37,search,beras organik,dummy-12,true,2026-12-10 20:00:00
+38,view,P004,dummy-12,true,2026-12-10 20:00:00
+39,direction,Javara Culture Kemang,dummy-12,true,2026-12-10 20:00:00
+40,chat,berapa harga gula kelapa?,dummy-12,true,2026-12-10 20:00:00
+41,search,mi sayur,dummy-13,true,2026-12-10 20:00:00
+42,view,P005,dummy-13,true,2026-12-10 20:00:00
+43,search,gula kelapa,dummy-14,true,2026-12-10 20:00:00
+44,view,P006,dummy-14,true,2026-12-10 20:00:00
+45,chat,bagaimana cara memesan?,dummy-14,true,2026-12-10 20:00:00
+46,search,gula kelapa,dummy-15,true,2026-12-10 20:00:00
+47,view,P007,dummy-15,true,2026-12-10 20:00:00
+48,direction,Javara Culture Kemang,dummy-15,true,2026-12-10 20:00:00
+49,search,gula kelapa,dummy-16,true,2026-12-10 20:00:00
+50,view,P008,dummy-16,true,2026-12-10 20:00:00
+51,chat,di mana lokasi toko kemang?,dummy-16,true,2026-12-10 20:00:00
+52,purchase,dummy,dummy-16,true,2026-12-10 20:00:00
+53,search,minyak kelapa,dummy-17,true,2026-12-10 20:00:00
+54,view,P009,dummy-17,true,2026-12-10 20:00:00
+55,search,minyak kelapa,dummy-18,true,2026-12-10 20:00:00
+56,view,P001,dummy-18,true,2026-12-10 20:00:00
+57,direction,Javara Culture Kemang,dummy-18,true,2026-12-10 20:00:00
+58,chat,apakah produknya organik?,dummy-18,true,2026-12-10 20:00:00
+59,search,beras organik,dummy-19,true,2026-12-10 20:00:00
+60,view,P002,dummy-19,true,2026-12-10 20:00:00
+61,search,mi sayur,dummy-20,true,2026-12-10 20:00:00
+62,view,P003,dummy-20,true,2026-12-10 20:00:00
+63,chat,di mana lokasi toko kemang?,dummy-20,true,2026-12-10 20:00:00
+64,search,gula kelapa,dummy-21,true,2026-12-10 20:00:00
+65,view,P004,dummy-21,true,2026-12-10 20:00:00
+66,direction,Javara Culture Kemang,dummy-21,true,2026-12-10 20:00:00
+67,search,gula kelapa,dummy-22,true,2026-12-10 20:00:00
+68,view,P005,dummy-22,true,2026-12-10 20:00:00
+69,chat,berapa harga gula kelapa?,dummy-22,true,2026-12-10 20:00:00
+70,search,gula kelapa,dummy-23,true,2026-12-10 20:00:00
+71,view,P006,dummy-23,true,2026-12-10 20:00:00
+72,search,minyak kelapa,dummy-24,true,2026-12-10 20:00:00
+73,view,P007,dummy-24,true,2026-12-10 20:00:00
+74,direction,Javara Culture Kemang,dummy-24,true,2026-12-10 20:00:00
+75,chat,bagaimana cara memesan?,dummy-24,true,2026-12-10 20:00:00
+76,purchase,dummy,dummy-24,true,2026-12-10 20:00:00
+77,search,minyak kelapa,dummy-25,true,2026-12-10 20:00:00
+78,view,P008,dummy-25,true,2026-12-10 20:00:00
+79,search,beras organik,dummy-26,true,2026-12-10 20:00:00
+80,view,P009,dummy-26,true,2026-12-10 20:00:00
+81,chat,di mana lokasi toko kemang?,dummy-26,true,2026-12-10 20:00:00
+82,search,mi sayur,dummy-27,true,2026-12-10 20:00:00
+83,view,P001,dummy-27,true,2026-12-10 20:00:00
+84,direction,Javara Culture Kemang,dummy-27,true,2026-12-10 20:00:00
+85,search,gula kelapa,dummy-28,true,2026-12-10 20:00:00
+86,view,P002,dummy-28,true,2026-12-10 20:00:00
+87,chat,apakah produknya organik?,dummy-28,true,2026-12-10 20:00:00
+88,search,gula kelapa,dummy-29,true,2026-12-10 20:00:00
+89,view,P003,dummy-29,true,2026-12-10 20:00:00
+90,search,gula kelapa,dummy-30,true,2026-12-10 20:00:00
+91,view,P004,dummy-30,true,2026-12-10 20:00:00
+92,direction,Javara Culture Kemang,dummy-30,true,2026-12-10 20:00:00
+93,chat,di mana lokasi toko kemang?,dummy-30,true,2026-12-10 20:00:00
+94,search,minyak kelapa,dummy-31,true,2026-12-10 20:00:00
+95,view,P005,dummy-31,true,2026-12-10 20:00:00
+96,search,minyak kelapa,dummy-32,true,2026-12-10 20:00:00
+97,view,P006,dummy-32,true,2026-12-10 20:00:00
+98,chat,berapa harga gula kelapa?,dummy-32,true,2026-12-10 20:00:00
+99,purchase,dummy,dummy-32,true,2026-12-10 20:00:00
+100,search,beras organik,dummy-33,true,2026-12-10 20:00:00
+101,view,P007,dummy-33,true,2026-12-10 20:00:00
+102,direction,Javara Culture Kemang,dummy-33,true,2026-12-10 20:00:00
+103,search,mi sayur,dummy-34,true,2026-12-10 20:00:00
+104,view,P008,dummy-34,true,2026-12-10 20:00:00
+105,chat,bagaimana cara memesan?,dummy-34,true,2026-12-10 20:00:00
+106,search,gula kelapa,dummy-35,true,2026-12-10 20:00:00
+107,view,P009,dummy-35,true,2026-12-10 20:00:00
+108,search,gula kelapa,dummy-36,true,2026-12-10 20:00:00
+109,view,P001,dummy-36,true,2026-12-10 20:00:00
+110,direction,Javara Culture Kemang,dummy-36,true,2026-12-10 20:00:00
+111,chat,di mana lokasi toko kemang?,dummy-36,true,2026-12-10 20:00:00
+112,search,gula kelapa,dummy-37,true,2026-12-10 20:00:00
+113,view,P002,dummy-37,true,2026-12-10 20:00:00
+114,search,minyak kelapa,dummy-38,true,2026-12-10 20:00:00
+115,view,P003,dummy-38,true,2026-12-10 20:00:00
+116,chat,apakah produknya organik?,dummy-38,true,2026-12-10 20:00:00
+117,search,minyak kelapa,dummy-39,true,2026-12-10 20:00:00
+118,view,P004,dummy-39,true,2026-12-10 20:00:00
+119,direction,Javara Culture Kemang,dummy-39,true,2026-12-10 20:00:00
+120,search,beras organik,dummy-40,true,2026-12-10 20:00:00
+121,view,P005,dummy-40,true,2026-12-10 20:00:00
+122,chat,di mana lokasi toko kemang?,dummy-40,true,2026-12-10 20:00:00
+123,purchase,dummy,dummy-40,true,2026-12-10 20:00:00
+124,search,mi sayur,dummy-41,true,2026-12-10 20:00:00
+125,view,P006,dummy-41,true,2026-12-10 20:00:00
+126,search,gula kelapa,dummy-42,true,2026-12-10 20:00:00
+127,view,P007,dummy-42,true,2026-12-10 20:00:00
+128,direction,Javara Culture Kemang,dummy-42,true,2026-12-10 20:00:00
+129,chat,berapa harga gula kelapa?,dummy-42,true,2026-12-10 20:00:00
+130,search,gula kelapa,dummy-43,true,2026-12-10 20:00:00
+131,view,P008,dummy-43,true,2026-12-10 20:00:00
+132,search,gula kelapa,dummy-44,true,2026-12-10 20:00:00
+133,view,P009,dummy-44,true,2026-12-10 20:00:00
+134,chat,bagaimana cara memesan?,dummy-44,true,2026-12-10 20:00:00
+135,search,minyak kelapa,dummy-45,true,2026-12-10 20:00:00
+136,view,P001,dummy-45,true,2026-12-10 20:00:00
+137,direction,Javara Culture Kemang,dummy-45,true,2026-12-10 20:00:00
+138,search,minyak kelapa,dummy-46,true,2026-12-10 20:00:00
+139,view,P002,dummy-46,true,2026-12-10 20:00:00
+140,chat,di mana lokasi toko kemang?,dummy-46,true,2026-12-10 20:00:00
+141,search,beras organik,dummy-47,true,2026-12-10 20:00:00
+142,view,P003,dummy-47,true,2026-12-10 20:00:00
+143,search,mi sayur,dummy-48,true,2026-12-10 20:00:00
+144,view,P004,dummy-48,true,2026-12-10 20:00:00
+145,direction,Javara Culture Kemang,dummy-48,true,2026-12-10 20:00:00
+146,chat,apakah produknya organik?,dummy-48,true,2026-12-10 20:00:00
+147,purchase,dummy,dummy-48,true,2026-12-10 20:00:00
+148,search,gula kelapa,dummy-49,true,2026-12-10 20:00:00
+149,view,P005,dummy-49,true,2026-12-10 20:00:00
+150,search,gula kelapa,dummy-50,true,2026-12-10 20:00:00
+151,view,P006,dummy-50,true,2026-12-10 20:00:00
+152,chat,di mana lokasi toko kemang?,dummy-50,true,2026-12-10 20:00:00
+153,search,gula kelapa,dummy-51,true,2026-12-10 20:00:00
+154,view,P007,dummy-51,true,2026-12-10 20:00:00
+155,direction,Javara Culture Kemang,dummy-51,true,2026-12-10 20:00:00
+156,search,minyak kelapa,dummy-52,true,2026-12-10 20:00:00
+157,view,P008,dummy-52,true,2026-12-10 20:00:00
+158,chat,berapa harga gula kelapa?,dummy-52,true,2026-12-10 20:00:00
+159,search,minyak kelapa,dummy-53,true,2026-12-10 20:00:00
+160,view,P009,dummy-53,true,2026-12-10 20:00:00
+161,search,beras organik,dummy-54,true,2026-12-10 20:00:00
+162,view,P001,dummy-54,true,2026-12-10 20:00:00
+163,direction,Javara Culture Kemang,dummy-54,true,2026-12-10 20:00:00
+164,chat,bagaimana cara memesan?,dummy-54,true,2026-12-10 20:00:00
+165,search,mi sayur,dummy-55,true,2026-12-10 20:00:00
+166,view,P002,dummy-55,true,2026-12-10 20:00:00
+167,search,gula kelapa,dummy-56,true,2026-12-10 20:00:00
+168,view,P003,dummy-56,true,2026-12-10 20:00:00
+169,chat,di mana lokasi toko kemang?,dummy-56,true,2026-12-10 20:00:00
+170,purchase,dummy,dummy-56,true,2026-12-10 20:00:00
+171,search,gula kelapa,dummy-57,true,2026-12-10 20:00:00
+172,view,P004,dummy-57,true,2026-12-10 20:00:00
+173,direction,Javara Culture Kemang,dummy-57,true,2026-12-10 20:00:00
+174,search,gula kelapa,dummy-58,true,2026-12-10 20:00:00
+175,view,P005,dummy-58,true,2026-12-10 20:00:00
+176,chat,apakah produknya organik?,dummy-58,true,2026-12-10 20:00:00
+177,search,minyak kelapa,dummy-59,true,2026-12-10 20:00:00
+178,view,P006,dummy-59,true,2026-12-10 20:00:00
+179,search,minyak kelapa,dummy-60,true,2026-12-10 20:00:00
+180,view,P007,dummy-60,true,2026-12-10 20:00:00
+181,direction,Javara Culture Kemang,dummy-60,true,2026-12-10 20:00:00
+182,chat,di mana lokasi toko kemang?,dummy-60,true,2026-12-10 20:00:00
+183,search,beras organik,dummy-61,true,2026-12-10 20:00:00
+184,view,P008,dummy-61,true,2026-12-10 20:00:00
+185,search,mi sayur,dummy-62,true,2026-12-10 20:00:00
+186,view,P009,dummy-62,true,2026-12-10 20:00:00
+187,chat,berapa harga gula kelapa?,dummy-62,true,2026-12-10 20:00:00
+188,search,gula kelapa,dummy-63,true,2026-12-10 20:00:00
+189,view,P001,dummy-63,true,2026-12-10 20:00:00
+190,direction,Javara Culture Kemang,dummy-63,true,2026-12-10 20:00:00
+191,search,gula kelapa,dummy-64,true,2026-12-10 20:00:00
+192,view,P002,dummy-64,true,2026-12-10 20:00:00
+193,chat,bagaimana cara memesan?,dummy-64,true,2026-12-10 20:00:00
+194,purchase,dummy,dummy-64,true,2026-12-10 20:00:00
+195,search,gula kelapa,dummy-65,true,2026-12-10 20:00:00
+196,view,P003,dummy-65,true,2026-12-10 20:00:00
+197,search,minyak kelapa,dummy-66,true,2026-12-10 20:00:00
+198,view,P004,dummy-66,true,2026-12-10 20:00:00
+199,direction,Javara Culture Kemang,dummy-66,true,2026-12-10 20:00:00
+200,chat,di mana lokasi toko kemang?,dummy-66,true,2026-12-10 20:00:00
+201,search,minyak kelapa,dummy-67,true,2026-12-10 20:00:00
+202,view,P005,dummy-67,true,2026-12-10 20:00:00
+203,search,beras organik,dummy-68,true,2026-12-10 20:00:00
+204,view,P006,dummy-68,true,2026-12-10 20:00:00
+205,chat,apakah produknya organik?,dummy-68,true,2026-12-10 20:00:00
+206,search,mi sayur,dummy-69,true,2026-12-10 20:00:00
+207,view,P007,dummy-69,true,2026-12-10 20:00:00
+208,direction,Javara Culture Kemang,dummy-69,true,2026-12-10 20:00:00
+209,search,gula kelapa,dummy-70,true,2026-12-10 20:00:00
+210,view,P008,dummy-70,true,2026-12-10 20:00:00
+211,chat,di mana lokasi toko kemang?,dummy-70,true,2026-12-10 20:00:00
+212,search,gula kelapa,dummy-71,true,2026-12-10 20:00:00
+213,view,P009,dummy-71,true,2026-12-10 20:00:00
+214,search,gula kelapa,dummy-72,true,2026-12-10 20:00:00
+215,view,P001,dummy-72,true,2026-12-10 20:00:00
+216,direction,Javara Culture Kemang,dummy-72,true,2026-12-10 20:00:00
+217,chat,berapa harga gula kelapa?,dummy-72,true,2026-12-10 20:00:00
+218,purchase,dummy,dummy-72,true,2026-12-10 20:00:00
+219,search,minyak kelapa,dummy-73,true,2026-12-10 20:00:00
+220,view,P002,dummy-73,true,2026-12-10 20:00:00
+221,search,minyak kelapa,dummy-74,true,2026-12-10 20:00:00
+222,view,P003,dummy-74,true,2026-12-10 20:00:00
+223,chat,bagaimana cara memesan?,dummy-74,true,2026-12-10 20:00:00
+224,search,beras organik,dummy-75,true,2026-12-10 20:00:00
+225,view,P004,dummy-75,true,2026-12-10 20:00:00
+226,direction,Javara Culture Kemang,dummy-75,true,2026-12-10 20:00:00
+227,search,mi sayur,dummy-76,true,2026-12-10 20:00:00
+228,view,P005,dummy-76,true,2026-12-10 20:00:00
+229,chat,di mana lokasi toko kemang?,dummy-76,true,2026-12-10 20:00:00
+230,search,gula kelapa,dummy-77,true,2026-12-10 20:00:00
+231,view,P006,dummy-77,true,2026-12-10 20:00:00
+232,search,gula kelapa,dummy-78,true,2026-12-10 20:00:00
+233,view,P007,dummy-78,true,2026-12-10 20:00:00
+234,direction,Javara Culture Kemang,dummy-78,true,2026-12-10 20:00:00
+235,chat,apakah produknya organik?,dummy-78,true,2026-12-10 20:00:00
+236,search,gula kelapa,dummy-79,true,2026-12-10 20:00:00
+237,view,P008,dummy-79,true,2026-12-10 20:00:00
+238,search,minyak kelapa,dummy-80,true,2026-12-10 20:00:00
+239,view,P009,dummy-80,true,2026-12-10 20:00:00
+240,chat,di mana lokasi toko kemang?,dummy-80,true,2026-12-10 20:00:00
+241,purchase,dummy,dummy-80,true,2026-12-10 20:00:00
+242,search,minyak kelapa,dummy-81,true,2026-12-10 20:00:00
+243,view,P001,dummy-81,true,2026-12-10 20:00:00
+244,direction,Javara Culture Kemang,dummy-81,true,2026-12-10 20:00:00
+245,search,beras organik,dummy-82,true,2026-12-10 20:00:00
+246,view,P002,dummy-82,true,2026-12-10 20:00:00
+247,chat,berapa harga gula kelapa?,dummy-82,true,2026-12-10 20:00:00
+248,search,mi sayur,dummy-83,true,2026-12-10 20:00:00
+249,view,P003,dummy-83,true,2026-12-10 20:00:00
+250,search,gula kelapa,dummy-84,true,2026-12-10 20:00:00
+251,view,P004,dummy-84,true,2026-12-10 20:00:00
+252,direction,Javara Culture Kemang,dummy-84,true,2026-12-10 20:00:00
+253,chat,bagaimana cara memesan?,dummy-84,true,2026-12-10 20:00:00
+254,search,gula kelapa,dummy-85,true,2026-12-10 20:00:00
+255,view,P005,dummy-85,true,2026-12-10 20:00:00
+256,search,gula kelapa,dummy-86,true,2026-12-10 20:00:00
+257,view,P006,dummy-86,true,2026-12-10 20:00:00
+258,chat,di mana lokasi toko kemang?,dummy-86,true,2026-12-10 20:00:00
+259,search,minyak kelapa,dummy-87,true,2026-12-10 20:00:00
+260,view,P007,dummy-87,true,2026-12-10 20:00:00
+261,direction,Javara Culture Kemang,dummy-87,true,2026-12-10 20:00:00
+262,search,minyak kelapa,dummy-88,true,2026-12-10 20:00:00
+263,view,P008,dummy-88,true,2026-12-10 20:00:00
+264,chat,apakah produknya organik?,dummy-88,true,2026-12-10 20:00:00
+265,purchase,dummy,dummy-88,true,2026-12-10 20:00:00
+266,search,beras organik,dummy-89,true,2026-12-10 20:00:00
+267,view,P009,dummy-89,true,2026-12-10 20:00:00
+268,search,mi sayur,dummy-90,true,2026-12-10 20:00:00
+269,view,P001,dummy-90,true,2026-12-10 20:00:00
+270,direction,Javara Culture Kemang,dummy-90,true,2026-12-10 20:00:00
+271,chat,di mana lokasi toko kemang?,dummy-90,true,2026-12-10 20:00:00
+272,search,gula kelapa,dummy-91,true,2026-12-10 20:00:00
+273,view,P002,dummy-91,true,2026-12-10 20:00:00
+274,search,gula kelapa,dummy-92,true,2026-12-10 20:00:00
+275,view,P003,dummy-92,true,2026-12-10 20:00:00
+276,chat,berapa harga gula kelapa?,dummy-92,true,2026-12-10 20:00:00
+277,search,gula kelapa,dummy-93,true,2026-12-10 20:00:00
+278,view,P004,dummy-93,true,2026-12-10 20:00:00
+279,direction,Javara Culture Kemang,dummy-93,true,2026-12-10 20:00:00
+280,search,minyak kelapa,dummy-94,true,2026-12-10 20:00:00
+281,view,P005,dummy-94,true,2026-12-10 20:00:00
+282,chat,bagaimana cara memesan?,dummy-94,true,2026-12-10 20:00:00
+283,search,minyak kelapa,dummy-95,true,2026-12-10 20:00:00
+284,view,P006,dummy-95,true,2026-12-10 20:00:00
+285,search,beras organik,dummy-96,true,2026-12-10 20:00:00
+286,view,P007,dummy-96,true,2026-12-10 20:00:00
+287,direction,Javara Culture Kemang,dummy-96,true,2026-12-10 20:00:00
+288,chat,di mana lokasi toko kemang?,dummy-96,true,2026-12-10 20:00:00
+289,purchase,dummy,dummy-96,true,2026-12-10 20:00:00
+290,search,mi sayur,dummy-97,true,2026-12-10 20:00:00
+291,view,P008,dummy-97,true,2026-12-10 20:00:00
+292,search,gula kelapa,dummy-98,true,2026-12-10 20:00:00
+293,view,P009,dummy-98,true,2026-12-10 20:00:00
+294,chat,apakah produknya organik?,dummy-98,true,2026-12-10 20:00:00
+295,search,gula kelapa,dummy-99,true,2026-12-10 20:00:00
+296,view,P001,dummy-99,true,2026-12-10 20:00:00
+297,direction,Javara Culture Kemang,dummy-99,true,2026-12-10 20:00:00
