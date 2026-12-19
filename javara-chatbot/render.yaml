@@ -1,0 +1,22 @@
+# Blueprint Render (opsional). Bisa juga dibuat manual: New > Web Service > Python.
+services:
+  - type: web
+    name: javara-chatbot
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt && python -m kb.build_kb
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
+      - key: CHUNK_STRATEGY
+        value: entity
+      - key: TOP_K
+        value: "3"
+      - key: EMBEDDING_BACKEND
+        value: tfidf

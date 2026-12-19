@@ -1,0 +1,50 @@
+[
+ {
+  "config": "entity_k3",
+  "chunk_strategy": "entity",
+  "top_k": 3,
+  "embedding": "tfidf",
+  "llm": "gemini-3.5-flash-lite",
+  "n_total": 50,
+  "n_answerable": 29,
+  "hit_at_k": 1.0,
+  "mrr": 0.914,
+  "konteks_memuat_jawaban": 0.966,
+  "gate_benar": 1.0,
+  "skor_core_pct": 97.5,
+  "skor_per_kategori_pct": {
+   "produk": 96.4,
+   "lokasi": 100.0,
+   "faq": 93.8,
+   "di_luar_kb": 100.0,
+   "di_luar_konteks": 100.0,
+   "ooc_tambahan_10": 100.0
+  },
+  "retrieval_ms_avg": 4.8,
+  "latency_ms_p50": 1907.7
+ },
+ {
+  "config": "fixed300_k5",
+  "chunk_strategy": "fixed300",
+  "top_k": 5,
+  "embedding": "tfidf",
+  "llm": "gemini-3.5-flash-lite",
+  "n_total": 50,
+  "n_answerable": 29,
+  "hit_at_k": 1.0,
+  "mrr": 0.874,
+  "konteks_memuat_jawaban": 0.966,
+  "gate_benar": 0.98,
+  "skor_core_pct": 95.0,
+  "skor_per_kategori_pct": {
+   "produk": 92.9,
+   "lokasi": 93.8,
+   "faq": 100.0,
+   "di_luar_kb": 91.7,
+   "di_luar_konteks": 100.0,
+   "ooc_tambahan_10": 100.0
+  },
+  "retrieval_ms_avg": 4.8,
+  "latency_ms_p50": 706.0
+ }
+]

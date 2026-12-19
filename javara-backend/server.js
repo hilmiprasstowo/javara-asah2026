@@ -86,7 +86,7 @@ route('POST', '/chat', async (r, h) => {
     try {
       const res = await fetch(process.env.CHATBOT_URL + '/chat', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ question }), signal: AbortSignal.timeout(12000),
+        body: JSON.stringify({ question }), signal: AbortSignal.timeout(30000),
       })
       if (!res.ok) throw new Error('status ' + res.status)
       answer = (await res.json()).answer
