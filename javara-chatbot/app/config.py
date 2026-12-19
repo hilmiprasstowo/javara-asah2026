@@ -29,7 +29,10 @@ class Settings:
     # Ambang skor kemiripan (cosine). Di bawah ambang -> "informasi belum tersedia".
     # Nilai default dituning di eval/dev_questions.csv (bukan di set uji) untuk backend tfidf.
     min_score: float = field(default_factory=lambda: float(_env("MIN_SCORE", "0.12")))
-    chroma_dir: str = field(default_factory=lambda: _env("CHROMA_DIR", str(ROOT / "chroma_db")))
+    # Kosong = indeks Chroma di memori (dipakai di Vercel: filesystem read-only, indeks kecil dibangun saat cold start).
+    chroma_dir: str = field(default_factory=lambda: _env("CHROMA_DIR", "" if os.getenv("VERCEL") else str(ROOT / "chroma_db")))
+    # Penyimpan vektor: chroma (default lokal) | numpy (default di Vercel, tanpa chromadb)
+    vector_store: str = field(default_factory=lambda: _env("VECTOR_STORE", "numpy" if os.getenv("VERCEL") else "chroma"))
     # LLM
     gemini_api_key: str = field(default_factory=lambda: _env("GEMINI_API_KEY", ""))
     gemini_model: str = field(default_factory=lambda: _env("GEMINI_MODEL", "gemini-3.5-flash-lite"))

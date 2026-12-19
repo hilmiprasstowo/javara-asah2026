@@ -70,10 +70,9 @@ class GeminiEmbedder:
 class Retriever:
     def __init__(self, chunk_strategy: str = "entity", embedding_backend: str = "tfidf",
                  chroma_dir: str | None = None, gemini_api_key: str = "",
-                 gemini_embedding_model: str = "gemini-embedding-001"):
-        import chromadb
-        from chromadb.config import Settings as ChromaSettings
-
+                 gemini_embedding_model: str = "gemini-embedding-001", vector_store: str = "chroma"):
+        # vector_store: "chroma" (ChromaDB) | "numpy" (cosine exact di memori; tanpa chromadb, bundle jauh lebih kecil)
+        self.vector_store = vector_store
         self.chunks = chunk_documents(build_documents(), **STRATEGIES[chunk_strategy])
         self.by_id = {c["chunk_id"]: c for c in self.chunks}
         corpus = [c["search_text"] for c in self.chunks]
@@ -83,6 +82,19 @@ class Retriever:
             self.embedder = GeminiEmbedder(gemini_api_key, gemini_embedding_model)
         else:
             raise ValueError(f"EMBEDDING_BACKEND tidak dikenal: {embedding_backend}")
+
+        if vector_store == "numpy":
+            self.matrix = np.asarray(self.embedder.embed(corpus), dtype=np.float32)  # sudah ternormalisasi
+            self.col = None
+        elif vector_store == "chroma":
+            self._init_chroma(corpus, chunk_strategy, embedding_backend, chroma_dir, gemini_embedding_model)
+        else:
+            raise ValueError(f"VECTOR_STORE tidak dikenal: {vector_store}")
+        self.strategy, self.backend = chunk_strategy, embedding_backend
+
+    def _init_chroma(self, corpus, chunk_strategy, embedding_backend, chroma_dir, gemini_embedding_model):
+        import chromadb
+        from chromadb.config import Settings as ChromaSettings
 
         fingerprint = hashlib.sha1(json.dumps(
             [embedding_backend, gemini_embedding_model if embedding_backend == "gemini" else "", corpus],
@@ -101,12 +113,15 @@ class Retriever:
                     documents=[c["text"] for c in self.chunks],
                     metadatas=[{"doc_id": c["doc_id"], "type": c["type"], "title": c["title"]} for c in self.chunks])
         self.col = col
-        self.strategy, self.backend = chunk_strategy, embedding_backend
 
     def search(self, question: str, k: int = 3) -> list[dict]:
         q = normalize_for_search(question)
         emb = (self.embedder.embed([q], task="RETRIEVAL_QUERY") if self.backend == "gemini"
                else self.embedder.embed([q]))
+        if self.vector_store == "numpy":
+            sims = self.matrix @ np.asarray(emb[0], dtype=np.float32)
+            top = np.argsort(-sims)[:min(k, len(self.chunks))]
+            return [{**self.chunks[i], "score": round(float(sims[i]), 4)} for i in top]
         res = self.col.query(query_embeddings=emb, n_results=min(k, len(self.chunks)))
         hits = []
         for cid, dist in zip(res["ids"][0], res["distances"][0]):

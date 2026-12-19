@@ -1,3 +1,4 @@
 {"name":"javara-backend","private":true,"type":"module",
-"scripts":{"dev":"node --env-file=.env server.js","dummy":"node --env-file=.env dummy.js","start":"node server.js"},
-"dependencies":{"@hapi/hapi":"^21.3.12","csv-parse":"^5.6.0","joi":"^17.13.3","pg":"^8.13.1"}}
+"scripts":{"dev":"node --env-file=.env server.js","seed":"node --env-file=.env seed.js","dummy":"node --env-file=.env dummy.js","start":"node server.js"},
+"engines":{"node":">=20"},
+"dependencies":{"csv-parse":"^5.6.0","express":"^5.1.0","joi":"^17.13.3","pg":"^8.13.1"}}

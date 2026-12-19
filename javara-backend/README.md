@@ -1,5 +1,7 @@
 # Backend Javara
-`npm install`, isi `.env`, `npm run dev`. Data dummy: `npm run dummy`.
+`npm install`, isi `.env`, `npm run seed` (sekali, membuat tabel dan mengisi produk/toko), lalu `npm run dev`. Data dummy: `npm run dummy`.
+
+Express, diekspor sebagai function untuk Vercel (`server.js`). Tabel tidak lagi dibuat ulang saat server mulai.
 
 | Method | Path (/api/v1) | Fungsi |
 |---|---|---|
@@ -12,4 +14,4 @@
 | GET | /insights (?format=csv) | ringkasan |
 | POST | /chat | diteruskan ke CHATBOT_URL (ditunda) |
 
-Skema: `db.js`. Sumber data: `data/sources.csv`. Harga dan alamat masih perlu verifikasi.
+Skema dan seeding: `schema.js` (dijalankan lewat `seed.js`). Sumber data: `data/sources.csv`. Harga dan alamat masih perlu verifikasi.

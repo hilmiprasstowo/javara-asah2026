@@ -4,7 +4,7 @@ services:
     name: javara-chatbot
     runtime: python
     plan: free
-    buildCommand: pip install -r requirements.txt && python -m kb.build_kb
+    buildCommand: pip install -r requirements-chroma.txt && python -m kb.build_kb
     startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
     healthCheckPath: /health
     envVars:
@@ -18,5 +18,7 @@ services:
         value: entity
       - key: TOP_K
         value: "3"
+      - key: VECTOR_STORE
+        value: chroma
       - key: EMBEDDING_BACKEND
         value: tfidf

@@ -1,0 +1,11 @@
+.env
+.venv
+chroma_db
+__pycache__
+.pytest_cache
+eval
+tests
+cek_gemini.py
+render.yaml
+requirements-dev.txt
+README.md

@@ -23,13 +23,20 @@ log = logging.getLogger("javara-chatbot")
 state: dict = {}
 
 
+def get_rag() -> RagPipeline:
+    """Bangun pipeline sekali per instance. Lazy, agar tetap jalan di serverless meski lifespan tidak dipanggil."""
+    if "rag" not in state:
+        state["rag"] = RagPipeline(get_settings())
+    return state["rag"]
+
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     s = get_settings()
-    state["rag"] = RagPipeline(s)
+    rag = get_rag()
     log.warning("Chatbot siap: %d chunk, strategy=%s, embedding=%s, llm=%s",
-                len(state["rag"].retriever.chunks), s.chunk_strategy, s.embedding_backend,
-                s.gemini_model if state["rag"].llm else "TIDAK AKTIF (GEMINI_API_KEY kosong)")
+                len(rag.retriever.chunks), s.chunk_strategy, s.embedding_backend,
+                s.gemini_model if rag.llm else "TIDAK AKTIF (GEMINI_API_KEY kosong)")
     yield
 
 
@@ -103,7 +110,7 @@ def root():
 
 @app.get("/health", tags=["status"])
 def health():
-    rag: RagPipeline = state["rag"]
+    rag = get_rag()
     return {"status": "ok", "chunks": len(rag.retriever.chunks), "chunk_strategy": rag.s.chunk_strategy,
             "embedding": rag.s.embedding_backend, "llm_ready": rag.llm is not None,
             "llm_model": rag.s.gemini_model if rag.llm else None}
@@ -117,4 +124,4 @@ async def chat(req: ChatRequest):
 
     Backend cukup membaca field `answer`. Field lain untuk log, debugging, dan evaluasi.
     """
-    return await run_in_threadpool(state["rag"].answer, req.question, req.top_k)
+    return await run_in_threadpool(get_rag().answer, req.question, req.top_k)

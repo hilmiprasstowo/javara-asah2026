@@ -1,5 +1,6 @@
 // Data DUMMY, bisa dijalankan ulang: baris dummy lama dihapus dulu.
-import { db, q, setup } from './db.js'
+import { db, q } from './db.js'
+import { setup } from './schema.js'
 await setup()
 await q('DELETE FROM interactions WHERE dummy')
 const add = (type, value, sid) => q('INSERT INTO interactions (type,value,session_id,dummy) VALUES ($1,$2,$3,true)', [type, value, sid])

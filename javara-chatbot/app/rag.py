@@ -138,7 +138,7 @@ class RagPipeline:
         self.s = settings
         self.retriever = Retriever(settings.chunk_strategy, settings.embedding_backend,
                                    settings.chroma_dir if persist else None,
-                                   settings.gemini_api_key, settings.gemini_embedding_model)
+                                   settings.gemini_api_key, settings.gemini_embedding_model, settings.vector_store)
         self.vocab = build_domain_vocab()
         self.llm = None
         if (use_llm is None and settings.gemini_api_key) or use_llm:

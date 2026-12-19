@@ -20,9 +20,9 @@ Capstone Project **Asah 2026** (led by Dicoding, supported by GoTo), Tim **A26-C
 | Bagian | Teknologi |
 |---|---|
 | Frontend | React, Vite, Tailwind CSS, Axios |
-| Backend | Node.js, Hapi.js, Joi |
+| Backend | Node.js, Express, Joi |
 | Database | PostgreSQL (Neon free tier) |
-| Chatbot | FastAPI, ChromaDB, Gemini API (**belum**) |
+| Chatbot | FastAPI, ChromaDB (lokal) / cosine numpy (Vercel), Gemini API |
 | Analisis | Python, pandas, Jupyter Notebook |
 
 ## Struktur Repository
@@ -42,6 +42,7 @@ Prasyarat: Node.js LTS dan akun Neon (PostgreSQL gratis).
 cd javara-backend
 cp .env.example .env      # isi DATABASE_URL dengan connection string Neon
 npm install
+npm run seed              # sekali saja: membuat tabel + isi produk/toko
 npm run dummy             # membuat data interaksi dummy
 npm run dev               # http://localhost:3000/api/v1/products
 ```
@@ -55,6 +56,10 @@ npm run dev               # http://localhost:5173
 ```
 
 Tanpa `VITE_API_URL`, frontend memakai data contoh bawaan.
+
+## Deploy ke Vercel (link tetap)
+
+Langkah lengkap ada di [`DEPLOY_VERCEL.md`](DEPLOY_VERCEL.md): tiga project Vercel (chatbot, backend, frontend) dari satu repo.
 
 ## Endpoint Utama
 
@@ -77,6 +82,7 @@ Tanpa `VITE_API_URL`, frontend memakai data contoh bawaan.
 - Data pencarian, klik, pembelian, klik petunjuk arah, dan pertanyaan chatbot adalah **data dummy/synthetic** (kolom `dummy`). Tidak ada data pribadi pelanggan.
 - Hasil analisis hanya gambaran awal, bukan dasar keputusan bisnis. Lihat `analysis/DATA_DICTIONARY.md`.
 - Hosting free tier dapat lambat saat pertama diakses (cold start).
+- Di Vercel, chatbot memakai pencarian cosine numpy sebagai pengganti ChromaDB (bundle function terbatas 500 MB). Hasil pencarian diuji identik dengan ChromaDB pada 70 pertanyaan uji.
 
 ## Status
 
